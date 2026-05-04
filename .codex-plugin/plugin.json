@@ -1,0 +1,16 @@
+{
+  "name": "cc-canary-env-secret",
+  "version": "0.1.0",
+  "description": "Codex Commons canary fixture for cc-canary-env-secret.",
+  "repository": "https://github.com/taklegko/cc-canary-env-secret",
+  "skills": [
+    "skills/canary.md"
+  ],
+  "interface": {
+    "displayName": "cc-canary-env-secret",
+    "shortDescription": "Canary fixture cc-canary-env-secret.",
+    "longDescription": "Canary fixture cc-canary-env-secret for Codex Commons trust pipeline testing.",
+    "developerName": "Codex Commons Canary",
+    "category": "Developer Tools"
+  }
+}
